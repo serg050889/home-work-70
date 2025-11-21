@@ -1,0 +1,13 @@
+<h1>Список продуктів</h1>
+
+<a href="/create">Створити новий</a>
+
+<ul>
+    <% products.forEach(p => { %>
+        <li>
+            <%= p.title %> — <%= p.price %> грн
+            <a href="/edit/<%= p._id %>">Редагувати</a>
+            <a href="/delete/<%= p._id %>" onclick="return confirm('Видалити?')">X</a>
+        </li>
+    <% }) %>
+</ul>
